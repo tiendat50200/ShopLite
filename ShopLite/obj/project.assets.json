@@ -6324,11 +6324,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\ShopLite.csproj",
+      "projectUniqueName": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\ShopLite\\ShopLite.csproj",
       "projectName": "ShopLite",
-      "projectPath": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\ShopLite.csproj",
+      "projectPath": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\ShopLite\\ShopLite.csproj",
       "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\obj\\",
+      "outputPath": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\ShopLite\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

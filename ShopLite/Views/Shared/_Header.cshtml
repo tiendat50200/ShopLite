@@ -1,0 +1,58 @@
+﻿@{
+	var isAuthed = User?.Identity?.IsAuthenticated ?? false;
+}
+<header class="sl-header sticky-top">
+	<div class="container d-flex align-items-center justify-content-between py-2">
+		<div class="d-flex align-items-center gap-3">
+			<button class="btn d-md-none p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+				<span class="sl-icon">☰</span>
+			</button>
+			<a href="/" class="sl-logo">ROUTINE<span class="sl-dot">•</span></a>
+		</div>
+
+
+		<nav class="d-none d-md-flex sl-mainnav">
+			<div class="sl-navitem" data-mega="mega-men">Nam</div>
+			<div class="sl-navitem" data-mega="mega-women">Nữ</div>
+			<a class="sl-navlink" href="/News">Về Routine</a>
+			<a class="sl-navlink" href="/Catalog?q=brand">Thương Hiệu</a>
+			<a class="sl-navlink text-danger" href="/Catalog?q=sale">Khuyến Mãi</a>
+		</nav>
+
+
+		<div class="d-flex align-items-center gap-3">
+			<button class="btn p-0" onclick="SL.openSearch()" aria-label="Tìm kiếm"><span class="sl-icon">🔍</span></button>
+			@if (!isAuthed)
+			{
+				<a href="/Account/Login" class="sl-iclink">Đăng nhập</a>
+			}
+			else
+			{
+
+				<a href="/Orders/My" class="sl-iclink">Đơn hàng</a>
+			}
+			<a href="/Cart" class="position-relative sl-iclink">
+				<span class="sl-icon">👜</span>
+				<span id="cartBadge" class="sl-badge">0</span>
+			</a>
+			<button class="btn p-0 d-md-none" onclick="SL.toggleHeaderMore()"><span class="sl-icon">⋯</span></button>
+		</div>
+	</div>
+
+
+	@await Html.PartialAsync("_MegaMenu")
+
+
+	<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+		<div class="offcanvas-header">
+			<h5 id="offcanvasMenuLabel" class="mb-0">Danh mục</h5>
+			<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+		</div>
+		<div class="offcanvas-body">
+			<a class="sl-drawer-item" href="/Catalog?categoryId=1">Nam</a>
+			<a class="sl-drawer-item" href="/Catalog?categoryId=2">Nữ</a>
+			<a class="sl-drawer-item" href="/News">Về Routine</a>
+			<a class="sl-drawer-item text-danger" href="/Catalog?q=sale">Khuyến mãi</a>
+		</div>
+	</div>
+</header>

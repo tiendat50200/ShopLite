@@ -1,0 +1,70 @@
+﻿@model ShopLite.Models.Product
+@{
+	Layout = "/Areas/Admin/Views/Shared/_Layout.cshtml";
+	ViewData["Title"] = "Thêm sản phẩm";
+}
+<div class="card sl-card">
+	<div class="card-body">
+		<form method="post">
+			<div class="row g-3">
+				<div class="col-md-6">
+					<label class="form-label">Tên</label>
+					<input class="form-control" asp-for="Name" />
+				</div>
+				<div class="col-md-3">
+					<label class="form-label">Slug</label>
+					<input class="form-control" asp-for="Slug" />
+				</div>
+				<div class="col-md-3">
+					<label class="form-label">SKU</label>
+					<input class="form-control" asp-for="SKU" />
+				</div>
+				<div class="col-md-8">
+					<label class="form-label">Mô tả</label>
+<textarea class="form-control" asp-for="Description" rows="5"></textarea>
+				</div>
+				<div class="col-md-2">
+					<label class="form-label">Giá gốc</label>
+					<input class="form-control" asp-for="BasePrice" />
+				</div>
+				<div class="col-md-2">
+					<label class="form-label">Danh mục</label>
+					<select class="form-select" asp-for="CategoryId" asp-items="@(new SelectList(ViewBag.Categories, "Id", "Name"))"></select>
+				</div>
+			</div>
+
+
+			<hr class="my-4" />
+			<h6 class="fw-semibold mb-2">Biến thể</h6>
+			<div class="table-responsive">
+				<table class="table align-middle" id="variantTable">
+					<thead><tr><th>Màu</th><th>Size</th><th>SKU</th><th>Giá</th><th>Tồn</th><th></th></tr></thead>
+					<tbody></tbody>
+				</table>
+			</div>
+			<button class="btn btn-outline-secondary mb-3" type="button" onclick="addRow()">+ Thêm biến thể</button>
+			<div class="text-end">
+				<a class="btn btn-outline-secondary" href="/admin/products">Huỷ</a>
+				<button class="btn btn-dark">Lưu sản phẩm</button>
+			</div>
+		</form>
+	</div>
+</div>
+@section Scripts {
+	<script>
+		let idx=0;
+		function addRow(v={color:'',size:'',sku:'',price:'',stock:''}){
+		const tr = document.createElement('tr');
+		tr.innerHTML=`
+		<td><input class="form-control" name="variants[${idx}].Color" value="${v.color}"/></td>
+		<td><input class="form-control" name="variants[${idx}].Size" value="${v.size}"/></td>
+		<td><input class="form-control" name="variants[${idx}].SKU" value="${v.sku}"/></td>
+		<td><input class="form-control" name="variants[${idx}].Price" type="number" step="1000" value="${v.price}"/></td>
+		<td><input class="form-control" name="variants[${idx}].Stock" type="number" value="${v.stock}"/></td>
+		<td class="text-end"><button class="btn btn-link text-danger" type="button" onclick="this.closest('tr').remove()">Xoá</button></td>`;
+		document.querySelector('#variantTable tbody').appendChild(tr); idx++;
+		}
+		// dòng đầu
+		addRow();
+	</script>
+}

@@ -1,0 +1,125 @@
+﻿@model ShopLite.Models.Product
+
+<!-- Chọn biến thể + Thêm vào giỏ -->
+<form method="post" action="/Cart/Add">
+    <div class="row g-2">
+        <div class="col-6">
+            <label class="form-label small">Màu sắc</label>
+            <select class="form-select" id="colorSelect" onchange="syncVariant()">
+                <option value="">Chọn màu</option>
+                @foreach (var c in Model.Variants.Where(v => !string.IsNullOrEmpty(v.Color)).Select(v => v.Color).Distinct())
+                {
+                    <option>@c</option>
+                }
+            </select>
+        </div>
+        <div class="col-6">
+            <label class="form-label small">Kích cỡ</label>
+            <select class="form-select" id="sizeSelect" onchange="syncVariant()">
+                <option value="">Chọn size</option>
+                @foreach (var s in Model.Variants.Where(v => !string.IsNullOrEmpty(v.Size)).Select(v => v.Size).Distinct())
+                {
+                    <option>@s</option>
+                }
+            </select>
+        </div>
+    </div>
+
+    <input type="hidden" name="productId" value="@Model.Id" />
+    <input type="hidden" name="variantId" id="variantId" />
+
+    <div class="d-flex align-items-center gap-2 mt-2">
+        <label class="form-label small mb-0">Số lượng</label>
+        <input type="number" class="form-control" style="max-width:120px" name="quantity" value="1" min="1" />
+    </div>
+
+    <div id="stockHint" class="small text-muted mt-1">Chọn màu/size để xem tồn kho.</div>
+
+    <button class="btn btn-dark btn-lg mt-2" type="submit" disabled id="addBtn">Thêm vào giỏ</button>
+</form>
+
+<hr class="my-4" />
+
+<!-- Sản phẩm liên quan -->
+<h6 class="fw-semibold mb-2">Sản phẩm liên quan</h6>
+<div class="row g-3">
+    @foreach (var rel in (Model.Category?.Products ?? Enumerable.Empty<ShopLite.Models.Product>()).Where(p => p.Id != Model.Id).Take(4))
+    {
+        <div class="col-6 col-md-3">
+            <a class="sl-card d-block" href="/Catalog/Detail/@rel.Id">
+                <div class="sl-card-imgwrap">
+                    <img class="sl-card-img" src="/img/sample-product.jpg" alt="@rel.Name" />
+                </div>
+                <div class="sl-card-body">
+                    <div class="sl-card-name">@rel.Name</div>
+                    <div class="sl-card-price">@rel.Variants.Min(v => v.Price).ToString("N0") đ</div>
+                </div>
+            </a>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        const variants = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(
+                    Model.Variants.Select(v => new { id = v.Id, color = v.Color, size = v.Size, stock = v.Stock, price = v.Price })
+            ));
+    function syncVariant(){
+        const c = document.getElementById('colorSelect').value;
+        const s = document.getElementById('sizeSelect').value;
+        const v = variants.find(x => (c ? x.color === c : true) && (s ? x.size === s : true));
+        const addBtn = document.getElementById('addBtn');
+        if(!v){
+            document.getElementById('variantId').value = '';
+            addBtn.disabled = true;
+            document.getElementById('stockHint').innerText = 'Chọn đủ màu/size';
+            return;
+        }
+        document.getElementById('variantId').value = v.id;
+        document.getElementById('stockHint').innerText = v.stock > 0 ? `Còn hàng: ${v.stock}` : 'Hết hàng';
+        addBtn.disabled = v.stock <= 0;
+    }
+</script>
+}
+
+<!-- Đánh giá -->
+<div class="mt-5">
+    <h5 class="fw-semibold mb-3">Đánh giá (@Model.RatingCount)</h5>
+
+    @if (Model.Reviews?.Any() == true)
+    {
+        <div class="list-group mb-3">
+            @foreach (var r in Model.Reviews.OrderByDescending(x => x.CreatedAt))
+            {
+                <div class="list-group-item">
+                    <div class="d-flex justify-content-between">
+                        <strong>★ @r.Rating</strong>
+                        <small class="text-muted">@r.CreatedAt.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</small>
+                    </div>
+                    <div>@r.Comment</div>
+                </div>
+            }
+        </div>
+    }
+
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <form method="post" action="/Reviews/Create" class="border rounded-4 p-3">
+            <input type="hidden" name="ProductId" value="@Model.Id" />
+            <div class="row g-2 align-items-center">
+                <div class="col-12 col-md-2"><label class="form-label mb-0">Đánh giá</label></div>
+                <div class="col-6 col-md-2">
+                    <input class="form-control" type="number" name="Rating" min="1" max="5" value="5" />
+                </div>
+                <div class="col-12 col-md-8">
+                    <input class="form-control" name="Comment" placeholder="Cảm nhận của bạn" />
+                </div>
+            </div>
+            <div class="mt-2 text-end"><button class="btn btn-dark">Gửi</button></div>
+        </form>
+    }
+    else
+    {
+        <div class="alert alert-light">Vui lòng <a href="/Account/Login">đăng nhập</a> để đánh giá.</div>
+    }
+</div>

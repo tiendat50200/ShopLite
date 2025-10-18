@@ -1,0 +1,79 @@
+﻿@model ShopLite.Models.Order
+@{
+	Layout = "/Areas/Admin/Views/Shared/_Layout.cshtml";
+	ViewData["Title"] = $"Đơn #{Model.Id}";
+}
+<div class="row g-4">
+	<div class="col-12 col-xl-8">
+		<div class="card sl-card">
+			<div class="card-header fw-semibold">Sản phẩm</div>
+			<div class="card-body p-0">
+				<table class="table align-middle mb-0">
+					<thead><tr><th>Sản phẩm</th><th>Biến thể</th><th class="text-end">SL</th><th class="text-end">Giá</th></tr></thead>
+					<tbody>
+						@foreach (var i in Model.Items)
+						{
+							<tr>
+								<td>@i.ProductName</td>
+								<td class="text-muted small">@i.VariantText</td>
+								<td class="text-end">@i.Quantity</td>
+								<td class="text-end">@((i.UnitPrice * i.Quantity).ToString("N0")) đ</td>
+							</tr>
+						}
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+	<div class="col-12 col-xl-4">
+		<div class="card sl-card mb-4">
+			<div class="card-header fw-semibold">Khách hàng</div>
+			<div class="card-body">
+				<div><strong>@Model.CustomerName</strong></div>
+				<div class="text-muted">@Model.CustomerPhone</div>
+				<div class="mt-2">@Model.ShippingAddress</div>
+			</div>
+		</div>
+		<div class="card sl-card mb-4">
+			<div class="card-header fw-semibold">Tổng tiền</div>
+			<div class="card-body">
+				<div class="d-flex justify-content-between"><span>Tạm tính</span><strong>@Model.Subtotal.ToString("N0") đ</strong></div>
+				<div class="d-flex justify-content-between"><span>VAT</span><strong>@Model.VAT.ToString("N0") đ</strong></div>
+				<div class="d-flex justify-content-between"><span>Giảm</span><strong>-@Model.Discount.ToString("N0") đ</strong></div>
+				<hr />
+				<div class="d-flex justify-content-between fs-5"><span>Tổng</span><strong>@Model.Total.ToString("N0") đ</strong></div>
+			</div>
+		</div>
+		<div class="card sl-card">
+			<div class="card-header fw-semibold">Trạng thái</div>
+			<div class="card-body">
+				<form method="post" action="/admin/orders/UpdateStatus/@Model.Id">
+					<select class="form-select mb-2" name="status">
+						@foreach (var s in Enum.GetValues(typeof(ShopLite.Models.OrderStatus)))
+						{
+							<option value="@s" selected="@(s.Equals(Model.Status))">@s</option>
+						}
+					</select>
+					<input class="form-control mb-2" name="note" placeholder="Ghi chú" />
+					<button class="btn btn-dark w-100">Cập nhật</button>
+				</form>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+@if (ViewBag.Histories != null)
+{
+	<div class="card sl-card mt-4">
+		<div class="card-header fw-semibold">Lịch sử</div>
+		<div class="card-body">
+			<ul class="sl-mini-list">
+				@foreach (var h in ViewBag.Histories)
+				{
+					<li>@h.At.ToLocalTime(): @h.Action <span class="text-muted">(@h.ByUserName)</span></li>
+				}
+			</ul>
+		</div>
+	</div>
+}

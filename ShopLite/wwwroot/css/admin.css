@@ -1,0 +1,8 @@
+﻿namespace ShopLite.wwwroot.css
+{
+    public class admin
+{
+    @import url('/css/theme.css');
+    /* Admin overrides */
+}
+}

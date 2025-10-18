@@ -1,0 +1,47 @@
+﻿@{
+	ViewData["Title"] = "Dashboard";
+	var revenue = ViewBag.Revenue30 as IEnumerable<dynamic>;
+	var top = ViewBag.TopProducts as IEnumerable<dynamic>;
+	var low = ViewBag.LowStocks as IEnumerable<ShopLite.Models.ProductVariant>;
+}
+<div class="row g-4">
+	<div class="col-12 col-xl-6">
+		<div class="card sl-card">
+			<div class="card-header fw-semibold">Doanh thu 30 ngày</div>
+			<div class="card-body">
+				<ul class="sl-mini-list">
+					@foreach (var d in revenue)
+					{
+						<li>@d.Date.ToString("dd/MM") <span class="float-end">@((decimal)d.Total).ToString("N0") đ</span></li>
+					}
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="col-12 col-md-6 col-xl-3">
+		<div class="card sl-card h-100">
+			<div class="card-header fw-semibold">Top bán chạy</div>
+			<div class="card-body">
+				<ol class="sl-mini-list">
+					@foreach (var t in top)
+					{
+						<li>@t.ProductName <span class="float-end">x@t.Qty</span></li>
+					}
+				</ol>
+			</div>
+		</div>
+	</div>
+	<div class="col-12 col-md-6 col-xl-3">
+		<div class="card sl-card h-100">
+			<div class="card-header fw-semibold">Tồn kho thấp</div>
+			<div class="card-body">
+				<ul class="sl-mini-list">
+					@foreach (var v in low)
+					{
+						<li>@v.SKU <span class="float-end">@v.Stock</span></li>
+					}
+				</ul>
+			</div>
+		</div>
+	</div>
+</div>

@@ -1,0 +1,10 @@
+﻿@model ShopLite.Models.Order
+@{
+	ViewData["Title"] = "Đặt hàng thành công";
+}
+<div class="container py-5 text-center">
+	<div class="display-6 fw-bold mb-3">Cảm ơn bạn!</div>
+	<p class="lead">Đơn hàng #@Model.Id đã được tạo. Chúng tôi sẽ liên hệ giao hàng sớm.</p>
+	<a class="btn btn-dark mt-2" href="/Orders/Detail/@Model.Id">Xem chi tiết đơn</a>
+	<div class="mt-4"><a href="/Catalog">Tiếp tục mua sắm</a></div>
+</div>

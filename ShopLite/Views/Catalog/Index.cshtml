@@ -1,0 +1,58 @@
+﻿@model IEnumerable<ShopLite.Models.Product>
+
+@{
+    ViewData["Title"] = "Sản phẩm";
+    var f = ViewBag.Filters;
+}
+
+<div class="sl-subnav border-bottom">
+    <div class="container d-flex align-items-center justify-content-between py-3 gap-3 flex-wrap">
+        <div class="d-flex align-items-center gap-3">
+            <button class="btn btn-outline-dark d-md-none" data-bs-toggle="offcanvas" data-bs-target="#filterCanvas">Lọc</button>
+            <div class="sl-breadcrumb"><a href="/">Trang chủ</a> / <strong>Sản phẩm</strong></div>
+        </div>
+
+        <form method="get" class="d-flex align-items-center gap-2">
+            <input type="hidden" name="categoryId" value="@(f?.categoryId)" />
+            <input type="hidden" name="minPrice" value="@(f?.minPrice)" />
+            <input type="hidden" name="maxPrice" value="@(f?.maxPrice)" />
+            <input type="hidden" name="color" value="@(f?.color)" />
+            <input type="hidden" name="size" value="@(f?.size)" />
+
+            <select class="form-select" name="sort" onchange="this.form.submit()">
+                <option value="new" selected="@(f?.sort == "new" ? "selected" : null)">Mới nhất</option>
+                <option value="price_asc" selected="@(f?.sort == "price_asc" ? "selected" : null)">Giá tăng dần</option>
+                <option value="price_desc" selected="@(f?.sort == "price_desc" ? "selected" : null)">Giá giảm dần</option>
+                <option value="name" selected="@(f?.sort == "name" ? "selected" : null)">Tên A→Z</option>
+            </select>
+
+            <div class="sl-searchbar">
+                <input name="q" value="@(f?.q)" placeholder="Tìm kiếm..." />
+                <button class="btn btn-dark">Tìm</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="container py-4">
+    <div class="row g-4">
+        @foreach (var p in Model)
+        {
+            <div class="col-6 col-md-4 col-xl-3">
+                <div class="sl-card h-100">
+                    <a href="/Catalog/Detail/@p.Id" class="sl-card-imgwrap">
+                        <img class="sl-card-img" src="/img/sample-product.jpg" alt="@p.Name" />
+                    </a>
+                    <div class="sl-card-body">
+                        <div class="sl-card-name">@p.Name</div>
+                        <div class="sl-card-price">@p.Variants.Min(v => v.Price).ToString("N0") đ</div>
+                        @if (p.RatingCount > 0)
+                        {
+                            <div class="sl-rating">★ @p.AvgRating (@p.RatingCount)</div>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

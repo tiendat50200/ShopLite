@@ -1,0 +1,62 @@
+﻿@model ShopLite.ViewModels.CartVM
+@{
+	ViewData["Title"] = "Giỏ hàng";
+}
+<div class="container py-4">
+	<h1 class="h4 fw-bold mb-4">Giỏ hàng</h1>
+	@if (!Model.Items.Any())
+	{
+		<div class="alert alert-light">Giỏ hàng trống. <a href="/Catalog">Tiếp tục mua sắm</a>.</div>
+	}
+	else
+	{
+		<div class="row g-4">
+			<div class="col-12 col-lg-8">
+				<div class="card sl-card">
+					<div class="card-body p-0">
+						<table class="table align-middle mb-0">
+							<tbody>
+								@foreach (var kv in Model.Items)
+								{
+									var it = kv.Value;
+									<tr>
+										<td style="width:88px"><img src="/img/sample-product.jpg" class="rounded-3" width="72" height="90" /></td>
+										<td>
+											<div class="fw-semibold">@it.Name</div>
+											<div class="text-muted small">@it.VariantText</div>
+										</td>
+										<td style="width:160px">
+											<form method="post" action="/Cart/Update" class="d-flex gap-2">
+												<input type="hidden" name="productId" value="@it.ProductId" />
+												<input type="hidden" name="variantId" value="@it.VariantId" />
+												<input class="form-control" type="number" name="quantity" min="0" value="@it.Quantity" />
+												<button class="btn btn-outline-dark">Cập nhật</button>
+											</form>
+										</td>
+										<td class="text-end">
+											@((it.UnitPrice * it.Quantity).ToString("N0")) đ
+											<form method="post" action="/Cart/Remove"><input type="hidden" name="productId" value="@it.ProductId" /><input type="hidden" name="variantId" value="@it.VariantId" /><button class="btn btn-link text-muted small">Xoá</button></form>
+										</td>
+									</tr>
+								}
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</div>
+			<div class="col-12 col-lg-4">
+				<div class="card sl-card">
+					<div class="card-body">
+						<form method="get" action="/Checkout">
+							<div class="mb-2">
+								<label class="form-label small">Mã giảm giá</label>
+								<input class="form-control" name="voucherCode" placeholder="SALE10" />
+							</div>
+							<button class="btn btn-dark w-100">Thanh toán</button>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	}
+</div>

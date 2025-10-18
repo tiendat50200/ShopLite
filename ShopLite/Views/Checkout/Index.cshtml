@@ -1,0 +1,59 @@
+﻿@model ShopLite.ViewModels.CheckoutInput
+@inject ShopLite.Services.ICartService Cart
+@inject ShopLite.Services.IPricingService Pricing
+@{
+	var cart = Cart.GetCart();
+	var priced = await Pricing.PriceAsync(cart, Context.Request.Query["voucherCode"].FirstOrDefault());
+	ViewData["Title"] = "Thanh toán";
+}
+<div class="container py-4">
+	<h1 class="h4 fw-bold mb-4">Thanh toán</h1>
+	@if (!cart.Items.Any())
+	{
+		<div class="alert alert-light">Giỏ hàng trống. <a href="/Catalog">Mua sắm ngay</a>.</div>
+	}
+	else
+	{
+		<div class="row g-4">
+			<div class="col-12 col-lg-8">
+				<div class="card sl-card">
+					<div class="card-body">
+						<form method="post" action="/Checkout/PlaceOrder">
+							<div class="row g-3">
+								<div class="col-md-6"><label class="form-label">Họ tên</label><input class="form-control" asp-for="FullName" /></div>
+								<div class="col-md-6"><label class="form-label">Điện thoại</label><input class="form-control" asp-for="Phone" /></div>
+								<div class="col-12"><label class="form-label">Địa chỉ</label><input class="form-control" asp-for="Address" /></div>
+								<div class="col-md-6">
+									<label class="form-label">Thanh toán</label>
+									<select class="form-select" asp-for="PaymentMethod"><option>COD</option><option>Chuyển khoản</option></select>
+								</div>
+								<div class="col-md-6"><label class="form-label">Voucher</label><input class="form-control" asp-for="VoucherCode" value="@priced.VoucherCode" /></div>
+								<div class="col-12"><label class="form-label">Ghi chú</label><textarea class="form-control" asp-for="Notes" rows="3"></textarea></div>
+								<div class="col-12 text-end"><button class="btn btn-dark btn-lg">Đặt hàng</button></div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+			<div class="col-12 col-lg-4">
+				<div class="card sl-card">
+					<div class="card-header fw-semibold">Tóm tắt đơn</div>
+					<div class="card-body">
+						<ul class="list-unstyled mb-3">
+							@foreach (var kv in cart.Items)
+							{
+								var i = kv.Value;
+								<li class="d-flex justify-content-between"><span>@i.Name (@i.Quantity)</span><span>@( (i.UnitPrice*i.Quantity).ToString("N0") ) đ</span></li>
+							}
+						</ul>
+						<div class="d-flex justify-content-between"><span>Tạm tính</span><strong>@priced.Subtotal.ToString("N0") đ</strong></div>
+						<div class="d-flex justify-content-between"><span>VAT</span><strong>@priced.VAT.ToString("N0") đ</strong></div>
+						<div class="d-flex justify-content-between"><span>Giảm</span><strong>-@priced.Discount.ToString("N0") đ</strong></div>
+						<hr />
+						<div class="d-flex justify-content-between fs-5"><span>Tổng</span><strong>@priced.Total.ToString("N0") đ</strong></div>
+					</div>
+				</div>
+			</div>
+		</div>
+	}
+</div>

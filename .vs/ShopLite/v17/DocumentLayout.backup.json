@@ -1,0 +1,1071 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Downloads\\ShopLite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\checkout\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\checkout\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\views\\orders\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\views\\orders\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\wwwroot\\img\\sample-product.jpg||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\wwwroot\\img\\sample-product.jpg||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\wwwroot\\img\\mega-women.jpg||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\wwwroot\\img\\mega-women.jpg||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\wwwroot\\img\\mega-men.jpg||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\wwwroot\\img\\mega-men.jpg||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\wwwroot\\img\\tile-women.jpg||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\wwwroot\\img\\tile-women.jpg||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\wwwroot\\img\\tile-men.jpg||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\wwwroot\\img\\tile-men.jpg||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\catalog\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\catalog\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\wwwroot\\css\\theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\wwwroot\\css\\theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\catalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\catalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\shared\\_megamenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\shared\\_megamenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\views\\shared\\_topbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\views\\shared\\_topbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Migrations\\20251017185258_SmallBizHardening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ShopLite\\Migrations\\20251017185258_SmallBizHardening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\services\\pricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\services\\pricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\models\\orderhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\models\\orderhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\models\\productvariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\models\\productvariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\services\\ipricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\services\\ipricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\models\\voucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\models\\voucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\controllers\\chatbotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\controllers\\chatbotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\controllers\\voucherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\controllers\\voucherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\migrations\\20251017180957_addcustomerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\migrations\\20251017180957_addcustomerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\viewmodels\\checkoutvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\viewmodels\\checkoutvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\viewmodels\\cartvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\viewmodels\\cartvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\services\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\services\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\services\\iinventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\services\\iinventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\data\\seed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\data\\seed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|c:\\users\\dell\\downloads\\shoplite\\shoplite\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1BF70-24CF-4720-BFA7-7C883888CF70}|ShopLite\\ShopLite.csproj|solutionrelative:shoplite\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 679,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Views\\Products\\Index.cshtml*",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Views\\Products\\Index.cshtml*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwDUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T08:37:01.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Views\\Orders\\Detail.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Views\\Orders\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Views\\Orders\\Detail.cshtml*",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Views\\Orders\\Detail.cshtml*",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T08:35:31.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "ShopLite\\Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T07:55:31.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ShopLite\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\css\\site.css*",
+              "RelativeToolTip": "ShopLite\\wwwroot\\css\\site.css*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-18T08:05:31.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Home\\Index.cshtml*",
+              "RelativeToolTip": "ShopLite\\Views\\Home\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T07:58:07.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Cart\\Index.cshtml*",
+              "RelativeToolTip": "ShopLite\\Views\\Cart\\Index.cshtml*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwD0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T08:18:20.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Checkout\\Success.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Checkout\\Success.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Checkout\\Success.cshtml*",
+              "RelativeToolTip": "ShopLite\\Views\\Checkout\\Success.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T08:19:17.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "sample-product.jpg",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\sample-product.jpg",
+              "RelativeDocumentMoniker": "ShopLite\\wwwroot\\img\\sample-product.jpg",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\sample-product.jpg",
+              "RelativeToolTip": "ShopLite\\wwwroot\\img\\sample-product.jpg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-10-18T08:22:10.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "mega-women.jpg",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\mega-women.jpg",
+              "RelativeDocumentMoniker": "ShopLite\\wwwroot\\img\\mega-women.jpg",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\mega-women.jpg",
+              "RelativeToolTip": "ShopLite\\wwwroot\\img\\mega-women.jpg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-10-18T08:22:01.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Program.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Program.cs*",
+              "RelativeToolTip": "ShopLite\\Program.cs*",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:50:36.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "mega-men.jpg",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\mega-men.jpg",
+              "RelativeDocumentMoniker": "ShopLite\\wwwroot\\img\\mega-men.jpg",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\mega-men.jpg",
+              "RelativeToolTip": "ShopLite\\wwwroot\\img\\mega-men.jpg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-10-18T08:21:49.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "tile-women.jpg",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\tile-women.jpg",
+              "RelativeDocumentMoniker": "ShopLite\\wwwroot\\img\\tile-women.jpg",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\tile-women.jpg",
+              "RelativeToolTip": "ShopLite\\wwwroot\\img\\tile-women.jpg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-10-18T08:21:41.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "tile-men.jpg",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\tile-men.jpg",
+              "RelativeDocumentMoniker": "ShopLite\\wwwroot\\img\\tile-men.jpg",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\img\\tile-men.jpg",
+              "RelativeToolTip": "ShopLite\\wwwroot\\img\\tile-men.jpg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-10-18T08:21:27.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Checkout\\Index.cshtml*",
+              "RelativeToolTip": "ShopLite\\Views\\Checkout\\Index.cshtml*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwDoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T08:18:55.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Catalog\\Detail.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Catalog\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Catalog\\Detail.cshtml*",
+              "RelativeToolTip": "ShopLite\\Views\\Catalog\\Detail.cshtml*",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T08:15:47.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "admin.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\css\\admin.css",
+              "RelativeDocumentMoniker": "ShopLite\\wwwroot\\css\\admin.css",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\css\\admin.css",
+              "RelativeToolTip": "ShopLite\\wwwroot\\css\\admin.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-18T08:04:46.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "ShopLite\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "ShopLite\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-18T08:04:28.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "theme.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\css\\theme.css",
+              "RelativeDocumentMoniker": "ShopLite\\wwwroot\\css\\theme.css",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\wwwroot\\css\\theme.css",
+              "RelativeToolTip": "ShopLite\\wwwroot\\css\\theme.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-18T08:04:10.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T08:03:51.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T08:03:14.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Footer.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_Footer.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Shared\\_Footer.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_Footer.cshtml",
+              "RelativeToolTip": "ShopLite\\Views\\Shared\\_Footer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T07:57:45.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_MegaMenu.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_MegaMenu.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Shared\\_MegaMenu.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_MegaMenu.cshtml",
+              "RelativeToolTip": "ShopLite\\Views\\Shared\\_MegaMenu.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAQwEcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T07:56:54.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Shared\\_Header.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "ShopLite\\Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T07:56:29.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Catalog\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Catalog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Catalog\\Index.cshtml",
+              "RelativeToolTip": "ShopLite\\Views\\Catalog\\Index.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T18:03:50.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_TopBar.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_TopBar.cshtml",
+              "RelativeDocumentMoniker": "ShopLite\\Views\\Shared\\_TopBar.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Views\\Shared\\_TopBar.cshtml",
+              "RelativeToolTip": "ShopLite\\Views\\Shared\\_TopBar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T07:56:03.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251017185258_SmallBizHardening.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Migrations\\20251017185258_SmallBizHardening.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Migrations\\20251017185258_SmallBizHardening.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Migrations\\20251017185258_SmallBizHardening.cs",
+              "RelativeToolTip": "ShopLite\\Migrations\\20251017185258_SmallBizHardening.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:52:58.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PricingService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\PricingService.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Services\\PricingService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\PricingService.cs",
+              "RelativeToolTip": "ShopLite\\Services\\PricingService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:59:03.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:11:56.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Controllers\\ReviewsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "ShopLite\\Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:15:05.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Product.cs",
+              "RelativeToolTip": "ShopLite\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:51:39.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:13:14.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\appsettings.json",
+              "RelativeDocumentMoniker": "ShopLite\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\appsettings.json",
+              "RelativeToolTip": "ShopLite\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T17:49:55.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ShopLite\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:53:26.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OrderHistory.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\OrderHistory.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Models\\OrderHistory.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\OrderHistory.cs",
+              "RelativeToolTip": "ShopLite\\Models\\OrderHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:25:03.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProductVariant.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\ProductVariant.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Models\\ProductVariant.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\ProductVariant.cs",
+              "RelativeToolTip": "ShopLite\\Models\\ProductVariant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:51:55.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IPricingService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\IPricingService.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Services\\IPricingService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\IPricingService.cs",
+              "RelativeToolTip": "ShopLite\\Services\\IPricingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:57:52.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Voucher.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Voucher.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Models\\Voucher.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Voucher.cs",
+              "RelativeToolTip": "ShopLite\\Models\\Voucher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:52:18.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "ShopLite\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAQwG8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:02:35.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CatalogController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\CatalogController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Controllers\\CatalogController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\CatalogController.cs",
+              "RelativeToolTip": "ShopLite\\Controllers\\CatalogController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:02:06.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ChatbotController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\ChatbotController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Controllers\\ChatbotController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\ChatbotController.cs",
+              "RelativeToolTip": "ShopLite\\Controllers\\ChatbotController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:16:30.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "ShopLite\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:16:12.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ShopLite\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:15:58.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Review.cs",
+              "RelativeToolTip": "ShopLite\\Models\\Review.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:15:29.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ShopLite\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:14:44.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:12:34.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "VouchersController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\VouchersController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Controllers\\VouchersController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\VouchersController.cs",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Controllers\\VouchersController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:11:36.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAQwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:11:18.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20251017180957_AddCustomerProfile.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Migrations\\20251017180957_AddCustomerProfile.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Migrations\\20251017180957_AddCustomerProfile.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Migrations\\20251017180957_AddCustomerProfile.cs",
+              "RelativeToolTip": "ShopLite\\Migrations\\20251017180957_AddCustomerProfile.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:09:58.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "ShopLite\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:52:55.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Media.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Media.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Models\\Media.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Media.cs",
+              "RelativeToolTip": "ShopLite\\Models\\Media.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:06:26.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ShopLite\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAzwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:03:20.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ShopLite\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:02:20.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CheckoutVMs.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\ViewModels\\CheckoutVMs.cs",
+              "RelativeDocumentMoniker": "ShopLite\\ViewModels\\CheckoutVMs.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\ViewModels\\CheckoutVMs.cs",
+              "RelativeToolTip": "ShopLite\\ViewModels\\CheckoutVMs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:01:17.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CartVMs.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\ViewModels\\CartVMs.cs",
+              "RelativeDocumentMoniker": "ShopLite\\ViewModels\\CartVMs.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\ViewModels\\CartVMs.cs",
+              "RelativeToolTip": "ShopLite\\ViewModels\\CartVMs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:01:00.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "InventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\InventoryService.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Services\\InventoryService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\InventoryService.cs",
+              "RelativeToolTip": "ShopLite\\Services\\InventoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:59:44.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "IInventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\IInventoryService.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Services\\IInventoryService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\IInventoryService.cs",
+              "RelativeToolTip": "ShopLite\\Services\\IInventoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:59:26.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\CartService.cs",
+              "RelativeToolTip": "ShopLite\\Services\\CartService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAQwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:57:24.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\ICartService.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Services\\ICartService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Services\\ICartService.cs",
+              "RelativeToolTip": "ShopLite\\Services\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:56:20.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Seed.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Data\\Seed.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Data\\Seed.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Data\\Seed.cs",
+              "RelativeToolTip": "ShopLite\\Data\\Seed.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:53:46.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Order.cs",
+              "RelativeToolTip": "ShopLite\\Models\\Order.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:52:40.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ShopLite\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\ShopLite\\ShopLite\\Models\\Category.cs",
+              "RelativeToolTip": "ShopLite\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:51:20.22Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

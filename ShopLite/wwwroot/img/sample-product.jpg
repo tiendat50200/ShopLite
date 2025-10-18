@@ -1,0 +1,6 @@
+﻿namespace ShopLite.wwwroot.img
+{
+    public class sample_product
+    {
+    }
+}

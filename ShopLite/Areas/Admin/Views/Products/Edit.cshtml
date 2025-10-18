@@ -1,0 +1,147 @@
+﻿@model ShopLite.Models.Product
+@{
+    Layout = "/Areas/Admin/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Sửa sản phẩm";
+}
+
+<div class="card sl-card">
+    <div class="card-body">
+        <h5 class="card-title">Chỉnh sửa thông tin sản phẩm</h5>
+        <hr />
+        <form method="post" asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Id" />
+
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label asp-for="Name" class="form-label">Tên sản phẩm</label>
+                    <input class="form-control" asp-for="Name" />
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+                <div class="col-md-3">
+                    <label asp-for="Slug" class="form-label">Slug</label>
+                    <input class="form-control" asp-for="Slug" />
+                    <span asp-validation-for="Slug" class="text-danger"></span>
+                </div>
+                <div class="col-md-3">
+                    <label asp-for="SKU" class="form-label">SKU</label>
+                    <input class="form-control" asp-for="SKU" />
+                    <span asp-validation-for="SKU" class="text-danger"></span>
+                </div>
+                <div class="col-md-8">
+                    <label asp-for="Description" class="form-label">Mô tả</label>
+                    <textarea class="form-control" asp-for="Description" rows="5"></textarea>
+                    <span asp-validation-for="Description" class="text-danger"></span>
+                </div>
+                <div class="col-md-4">
+                    <div class="mb-3">
+                        <label asp-for="BasePrice" class="form-label">Giá gốc</label>
+                        <input class="form-control" asp-for="BasePrice" />
+                        <span asp-validation-for="BasePrice" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="CategoryId" class="form-label">Danh mục</label>
+                        <select class="form-select" asp-for="CategoryId" asp-items="@(new SelectList(ViewBag.Categories, "Id", "Name"))">
+                            <option value="">-- Chọn danh mục --</option>
+                        </select>
+                        <span asp-validation-for="CategoryId" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+
+            <hr class="my-4" />
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <h6 class="fw-semibold mb-0">Biến thể sản phẩm</h6>
+                <button type="button" id="btnAddVariant" class="btn btn-sm btn-outline-primary">Thêm biến thể</button>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table align-middle" id="variantTable">
+                    <thead>
+                        <tr>
+                            <th>Màu</th>
+                            <th>Kích thước</th>
+                            <th>Giá bán</th>
+                            <th>Số lượng tồn kho</th>
+                            <th style="width: 50px;"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model.Variants != null)
+                        {
+                            for (var i = 0; i < Model.Variants.Count; i++)
+                            {
+                                <tr>
+                                    <td>
+                                        <input type="hidden" asp-for="Variants[i].Id" />
+                                        <input asp-for="Variants[i].Color" class="form-control" />
+                                    </td>
+                                    <td><input asp-for="Variants[i].Size" class="form-control" /></td>
+                                    <td><input asp-for="Variants[i].Price" class="form-control" /></td>
+                                    <td><input asp-for="Variants[i].Stock" class="form-control" /></td>
+                                    <td>
+                                        <button type="button" class="btn btn-sm btn-outline-danger btn-delete-variant">Xóa</button>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-4">
+                <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
+                <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        $(document).ready(function () {
+            // Hàm để đánh lại chỉ mục (index) cho các hàng trong bảng
+            function reindexVariantRows() {
+                $("#variantTable tbody tr").each(function (index, row) {
+                    $(row).find("input, select").each(function () {
+                        // Cập nhật thuộc tính 'name' và 'id' để phù hợp với model binding của list
+                        if (this.name) {
+                            this.name = this.name.replace(/\[\d+\]/, "[" + index + "]");
+                        }
+                        if (this.id) {
+                            this.id = this.id.replace(/_\d+__/, "_" + index + "__");
+                        }
+                    });
+                });
+            }
+
+            // Xử lý sự kiện click nút "Thêm biến thể"
+            $("#btnAddVariant").on("click", function () {
+                var newIndex = $("#variantTable tbody tr").length;
+                var newRow = `
+                    <tr>
+                        <td>
+                            <input type="hidden" name="Variants[${newIndex}].Id" value="0" />
+                            <input name="Variants[${newIndex}].Color" class="form-control" />
+                        </td>
+                        <td><input name="Variants[${newIndex}].Size" class="form-control" /></td>
+                        <td><input name="Variants[${newIndex}].Price" class="form-control" /></td>
+                        <td><input name="Variants[${newIndex}].Stock" class="form-control" /></td>
+                        <td>
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-delete-variant">Xóa</button>
+                        </td>
+                    </tr>`;
+                $("#variantTable tbody").append(newRow);
+            });
+
+            // Xử lý sự kiện click nút "Xóa" trên mỗi dòng (sử dụng event delegation)
+            $("#variantTable").on("click", ".btn-delete-variant", function () {
+                $(this).closest("tr").remove();
+                reindexVariantRows(); // Gọi hàm đánh lại chỉ mục sau khi xóa
+            });
+        });
+    </script>
+}

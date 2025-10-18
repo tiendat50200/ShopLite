@@ -1,0 +1,54 @@
+﻿@model IEnumerable<ShopLite.Models.Product>
+@{
+	Layout = "/Areas/Admin/Views/Shared/_Layout.cshtml";
+	ViewData["Title"] = "Sản phẩm";
+}
+<div class="card sl-card">
+	<div class="card-body">
+		<form class="row g-2 mb-3" method="get">
+			<div class="col-md-4">
+				<input class="form-control" name="q" placeholder="Tìm tên/SKU" value="@Context.Request.Query["q"]" />
+			</div>
+			<div class="col-md-3">
+				<select class="form-select" name="categoryId">
+					<option value="">Tất cả danh mục</option>
+					@foreach (var c in (IEnumerable<ShopLite.Models.Category>)ViewBag.Categories)
+					{
+						<option value="@c.Id" selected="@(Context.Request.Query["categoryId"].ToString() == c.Id.ToString())">@c.Name</option>
+					}
+				</select>
+			</div>
+			<div class="col-md-5 text-end">
+				<a class="btn btn-outline-secondary" href="/admin/products">Làm mới</a>
+				<a class="btn btn-dark" href="/admin/products/create">+ Thêm sản phẩm</a>
+			</div>
+		</form>
+
+
+		<div class="table-responsive">
+			<table class="table align-middle">
+				<thead><tr><th>Tên</th><th>SKU</th><th>Danh mục</th><th>Giá từ</th><th>Tồn thấp?</th><th class="text-end">Thao tác</th></tr></thead>
+				<tbody>
+					@foreach (var p in Model)
+					{
+						var minPrice = p.Variants.Any() ? p.Variants.Min(v => v.Price) : p.BasePrice;
+						var low = p.Variants.Any(v => v.Stock <= 5);
+						<tr>
+							<td class="fw-semibold">@p.Name</td>
+							<td class="text-muted">@p.SKU</td>
+							<td>@p.Category?.Name</td>
+							<td>@minPrice.ToString("N0") đ</td>
+							<td>@(low ? "<span class=\"badge bg-warning text-dark\">LOW</span>" : ""))</td>
+							<td class="text-end">
+								<a class="btn btn-sm btn-outline-secondary" href="/admin/products/edit/@p.Id">Sửa</a>
+								<form method="post" action="/admin/products/delete/@p.Id" class="d-inline" onsubmit="return confirm('Xoá sản phẩm?')">
+									<button class="btn btn-sm btn-outline-danger">Xoá</button>
+								</form>
+							</td>
+						</tr>
+					}
+				</tbody>
+			</table>
+		</div>
+	</div>
+</div>

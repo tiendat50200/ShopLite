@@ -1,0 +1,32 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<!-- HERO -->
+<section class="sl-hero position-relative">
+    <img src="/img/hero.jpg" class="w-100 sl-hero-img" alt="Hero" loading="eager" style="aspect-ratio:16/7;object-fit:cover;">
+    <div class="sl-hero-caption position-absolute top-50 start-50 translate-middle text-center text-white">
+        <div class="container">
+            <h1 class="display-1 fw-display text-white text-shadow">FALL ‘25</h1>
+            <a class="btn btn-light btn-lg mt-3" href="/Catalog">Mua ngay</a>
+        </div>
+    </div>
+</section>
+
+<!-- PROMO TILES -->
+<section class="container py-5">
+    <div class="row g-4">
+        <div class="col-12 col-md-6">
+            <a class="sl-tile d-block position-relative overflow-hidden" href="/Catalog?categoryId=1">
+                <img src="/img/tile-men.jpg" class="img-fluid rounded-4" alt="Men" loading="lazy">
+                <span class="sl-tile-caption position-absolute bottom-0 start-0 m-3 px-3 py-1 bg-dark text-white rounded-pill">Nam</span>
+            </a>
+        </div>
+        <div class="col-12 col-md-6">
+            <a class="sl-tile d-block position-relative overflow-hidden" href="/Catalog?categoryId=2">
+                <img src="/img/tile-women.jpg" class="img-fluid rounded-4" alt="Women" loading="lazy">
+                <span class="sl-tile-caption position-absolute bottom-0 start-0 m-3 px-3 py-1 bg-dark text-white rounded-pill">Nữ</span>
+            </a>
+        </div>
+    </div>
+</section>
